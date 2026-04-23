@@ -1,5 +1,44 @@
 export type Category = 'Cookies' | 'Tutorials' | 'Online Tools';
 
+export interface CategoryItem {
+  id: string;
+  name: string;
+  slug: string;
+  description: string;
+  icon: string;
+  platformCount: number;
+}
+
+export interface Platform {
+  id: string;
+  name: string;
+  description: string;
+  logo?: string;
+  website: string;
+  affiliateLink?: string;
+  rating: number;
+  reviewCount: number;
+  pricing: {
+    type: 'free' | 'freemium' | 'paid' | 'subscription' | 'one-time';
+    amount?: number;
+    currency?: string;
+    period?: 'monthly' | 'yearly' | 'one-time';
+  };
+  categories: string[];
+  features: string[];
+  pros: string[];
+  cons: string[];
+  popularCourses?: string[];
+  certificateOffered?: boolean;
+  image?: string;
+  slug?: string;
+  freeTrial?: {
+    available: boolean;
+    duration?: number;
+    durationUnit?: 'days' | 'weeks' | 'months';
+  };
+}
+
 export interface Article {
   slug: string;
   title: string;

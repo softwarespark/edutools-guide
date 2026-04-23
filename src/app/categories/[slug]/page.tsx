@@ -38,12 +38,8 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
 
         {/* Header */}
         <div className="bg-white rounded-xl shadow-md p-8 mb-8">
-          <div className="flex items-center gap-4 mb-4">
-            <span className="text-5xl">{category.icon}</span>
-            <div>
-              <h1 className="text-4xl font-bold text-gray-900 mb-2">{category.name}</h1>
-              <p className="text-gray-600 text-lg">{category.description}</p>
-            </div>
+          <div className="mb-4">
+            <h1 className="text-4xl font-bold text-gray-900 mb-2">{category.name}</h1>
           </div>
           <div className="flex items-center gap-2 text-sm text-gray-500">
             <span>{platforms.length} platform{platforms.length !== 1 ? 's' : ''}</span>
@@ -58,10 +54,11 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                 key={platform.id}
                 id={platform.id}
                 name={platform.name}
+                slug={platform.slug || platform.id}
                 description={platform.description}
                 rating={platform.rating}
                 reviewCount={platform.reviewCount}
-                pricing={platform.pricing}
+                pricing={platform.pricing.type}
                 categories={platform.categories}
                 certificateOffered={platform.certificateOffered}
               />

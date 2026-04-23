@@ -1,4 +1,4 @@
-import { Platform, Category } from '@/types';
+import { Platform, Category, CategoryItem } from '@/types/data';
 
 export const platforms: Platform[] = [
   {
@@ -381,7 +381,7 @@ export const platforms: Platform[] = [
   },
 ];
 
-export const categories: Category[] = [
+export const categories: CategoryItem[] = [
   {
     id: 'technology',
     name: 'Technology',
@@ -452,7 +452,7 @@ export const getPlatformBySlug = (slug: string): Platform | undefined => {
   return platforms.find((p) => p.id === slug);
 };
 
-export const getCategoryBySlug = (slug: string): Category | undefined => {
+export const getCategoryBySlug = (slug: string): CategoryItem | undefined => {
   return categories.find((c) => c.slug === slug);
 };
 

@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { SAMPLE_ARTICLES, Article } from '@/types/data';
+import { SAMPLE_ARTICLES, Article, Category } from '@/types/data';
 
 export default function AdminDashboard() {
   const [activeTab, setActiveTab] = useState('articles');
@@ -578,7 +578,7 @@ export default function AdminDashboard() {
                 onClick={() => {
                   setShowEditModal(false);
                   setEditingArticle(null);
-                  setNewArticle({ title: '', category: 'Cookies', excerpt: '', content: '', author: '', tags: '' });
+                  setNewArticle({ title: '', category: 'Cookies', excerpt: '', content: '', author: '', tags: '', featuredImage: '' });
                 }}
                 className="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors"
               >

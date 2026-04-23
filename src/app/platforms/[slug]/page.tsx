@@ -76,7 +76,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
               </div>
 
               <div className="flex flex-wrap gap-2 mb-6">
-                {platform.categories.map((category) => (
+                {platform.categories.map((category: string) => (
                   <Link
                     key={category}
                     href={`/categories/${category}`}
@@ -136,7 +136,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
             <div className="bg-white rounded-xl shadow-md p-8">
               <h2 className="text-2xl font-bold text-gray-900 mb-6">Key Features</h2>
               <ul className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                {platform.features.map((feature, index) => (
+                {platform.features.map((feature: string, index: number) => (
                   <li key={index} className="flex items-start gap-2">
                     <svg className="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
@@ -157,7 +157,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
                   Pros
                 </h2>
                 <ul className="space-y-3">
-                  {platform.pros.map((pro, index) => (
+                  {platform.pros.map((pro: string, index: number) => (
                     <li key={index} className="flex items-start gap-2">
                       <svg className="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
@@ -176,7 +176,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
                   Cons
                 </h2>
                 <ul className="space-y-3">
-                  {platform.cons.map((con, index) => (
+                  {platform.cons.map((con: string, index: number) => (
                     <li key={index} className="flex items-start gap-2">
                       <svg className="w-5 h-5 text-red-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
@@ -193,7 +193,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
               <div className="bg-white rounded-xl shadow-md p-8">
                 <h2 className="text-2xl font-bold text-gray-900 mb-6">Popular Courses</h2>
                 <ul className="space-y-3">
-                  {platform.popularCourses.map((course, index) => (
+                  {platform.popularCourses.map((course: string, index: number) => (
                     <li key={index} className="flex items-center gap-3 p-3 bg-gray-50 rounded-lg">
                       <div className="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 font-bold text-sm">
                         {index + 1}
@@ -240,7 +240,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
               <h3 className="text-lg font-bold text-gray-900 mb-4">Related Platforms</h3>
               <div className="space-y-3">
                 {platforms
-                  .filter((p) => p.id !== platform.id && p.categories.some((c) => platform.categories.includes(c)))
+                  .filter((p) => p.id !== platform.id && p.categories.some((c: string) => platform.categories.includes(c)))
                   .slice(0, 3)
                   .map((related) => (
                     <Link

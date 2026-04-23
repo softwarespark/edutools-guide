@@ -172,7 +172,7 @@ export default function ComparePage() {
                     {selectedPlatformData.map((platform) => (
                       <td key={platform.id} className="px-6 py-4">
                         <div className="flex flex-wrap gap-1">
-                          {platform.categories.slice(0, 4).map((category) => (
+                          {platform.categories.slice(0, 4).map((category: string) => (
                             <span
                               key={category}
                               className="px-2 py-1 bg-blue-50 text-blue-700 text-xs rounded-full capitalize"
@@ -198,7 +198,7 @@ export default function ComparePage() {
                     {selectedPlatformData.map((platform) => (
                       <td key={platform.id} className="px-6 py-4">
                         <ul className="space-y-1">
-                          {platform.features.slice(0, 5).map((feature, index) => (
+                          {platform.features.slice(0, 5).map((feature: string, index: number) => (
                             <li key={index} className="flex items-start gap-2 text-sm text-gray-700">
                               <svg className="w-4 h-4 text-green-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
@@ -217,7 +217,7 @@ export default function ComparePage() {
                     {selectedPlatformData.map((platform) => (
                       <td key={platform.id} className="px-6 py-4">
                         <ul className="space-y-1">
-                          {platform.pros.slice(0, 3).map((pro, index) => (
+                          {platform.pros.slice(0, 3).map((pro: string, index: number) => (
                             <li key={index} className="flex items-start gap-2 text-sm text-gray-700">
                               <svg className="w-4 h-4 text-green-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
@@ -236,7 +236,7 @@ export default function ComparePage() {
                     {selectedPlatformData.map((platform) => (
                       <td key={platform.id} className="px-6 py-4">
                         <ul className="space-y-1">
-                          {platform.cons.slice(0, 3).map((con, index) => (
+                          {platform.cons.slice(0, 3).map((con: string, index: number) => (
                             <li key={index} className="flex items-start gap-2 text-sm text-gray-700">
                               <svg className="w-4 h-4 text-red-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
