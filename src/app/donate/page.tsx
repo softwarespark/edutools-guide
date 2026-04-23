@@ -134,13 +134,6 @@ export default function DonatePage() {
           <p className="text-gray-600 mb-4">Can't donate right now?</p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link
-              href="/submit"
-              className="text-green-600 hover:text-green-700 font-medium"
-            >
-              Submit a Tool →
-            </Link>
-            <span className="text-gray-400">•</span>
-            <Link
               href="/blog"
               className="text-green-600 hover:text-green-700 font-medium"
             >

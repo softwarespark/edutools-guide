@@ -8,7 +8,7 @@ export default function Home() {
   const recentArticles = SAMPLE_ARTICLES.slice(1);
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen bg-gray-50">
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-purple-600 via-purple-500 to-red-500 text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -18,7 +18,7 @@ export default function Home() {
                 Welcome to{' '}
                 <span className="text-yellow-300">EduTools Guide</span>
               </h1>
-              <p className="text-xl text-white/90 mb-8 leading-relaxed">
+              <p className="text-xl text-white mb-8 leading-relaxed">
                 Your trusted resource for cookies, tutorials, and online tools. 
                 Discover practical guides and resources to enhance your learning journey.
               </p>

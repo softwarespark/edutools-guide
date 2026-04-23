@@ -18,7 +18,8 @@ export default function AdminDashboard() {
     excerpt: '',
     content: '',
     author: '',
-    tags: ''
+    tags: '',
+    featuredImage: ''
   });
 
   const handleDeleteArticle = (slug: string) => {
@@ -35,7 +36,8 @@ export default function AdminDashboard() {
       excerpt: article.excerpt,
       content: article.content,
       author: article.author || '',
-      tags: article.tags?.join(', ') || ''
+      tags: article.tags?.join(', ') || '',
+      featuredImage: article.featuredImage
     });
     setShowEditModal(true);
   };
@@ -50,13 +52,14 @@ export default function AdminDashboard() {
       excerpt: newArticle.excerpt,
       content: newArticle.content,
       author: newArticle.author || 'Admin',
-      tags: newArticle.tags.split(',').map(t => t.trim())
+      tags: newArticle.tags.split(',').map(t => t.trim()),
+      featuredImage: newArticle.featuredImage || editingArticle.featuredImage
     };
     
     setArticles(articles.map(a => a.slug === editingArticle.slug ? updatedArticle : a));
     setShowEditModal(false);
     setEditingArticle(null);
-    setNewArticle({ title: '', category: 'Cookies', excerpt: '', content: '', author: '', tags: '' });
+    setNewArticle({ title: '', category: 'Cookies', excerpt: '', content: '', author: '', tags: '', featuredImage: '' });
   };
 
   const handleAddArticle = () => {
@@ -66,7 +69,7 @@ export default function AdminDashboard() {
       category: newArticle.category,
       publishDate: new Date().toISOString().split('T')[0],
       excerpt: newArticle.excerpt,
-      featuredImage: 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800',
+      featuredImage: newArticle.featuredImage || 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800',
       content: newArticle.content,
       author: newArticle.author || 'Admin',
       tags: newArticle.tags.split(',').map(t => t.trim())
@@ -74,7 +77,7 @@ export default function AdminDashboard() {
     
     setArticles([article, ...articles]);
     setShowAddModal(false);
-    setNewArticle({ title: '', category: 'Cookies', excerpt: '', content: '', author: '', tags: '' });
+    setNewArticle({ title: '', category: 'Cookies', excerpt: '', content: '', author: '', tags: '', featuredImage: '' });
   };
 
   return (
@@ -83,9 +86,21 @@ export default function AdminDashboard() {
       <header className="bg-gray-900 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
           <div className="flex justify-between items-center">
-            <div>
-              <h1 className="text-3xl font-bold">Admin Dashboard</h1>
-              <p className="text-gray-400 mt-1">Manage your website content</p>
+            <div className="flex items-center gap-4">
+              <div className="relative w-12 h-12">
+                <img
+                  src="https://i.imgur.com/UbGHjQb.jpeg"
+                  alt="EduTools Guide Logo"
+                  className="w-full h-full object-contain mix-blend-multiply"
+                  onError={(e) => {
+                    (e.target as HTMLImageElement).style.display = 'none';
+                  }}
+                />
+              </div>
+              <div>
+                <h1 className="text-3xl font-bold">Admin Dashboard</h1>
+                <p className="text-gray-400 mt-1">Manage your website content</p>
+              </div>
             </div>
             <div className="flex items-center gap-4">
               <Link
@@ -407,6 +422,33 @@ export default function AdminDashboard() {
                   placeholder="tutorial, guide, tips"
                 />
               </div>
+              <div>
+                <label className="block text-sm font-medium text-gray-700 mb-2">
+                  Featured Image URL
+                </label>
+                <input
+                  type="url"
+                  value={newArticle.featuredImage}
+                  onChange={(e) => setNewArticle({ ...newArticle, featuredImage: e.target.value })}
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                  placeholder="https://images.unsplash.com/photo-..."
+                />
+                <p className="text-xs text-gray-500 mt-1">
+                  Leave empty for default image. Use Unsplash, Pexels, or any image URL.
+                </p>
+                {newArticle.featuredImage && (
+                  <div className="mt-2">
+                    <img 
+                      src={newArticle.featuredImage} 
+                      alt="Preview" 
+                      className="w-full h-32 object-cover rounded-lg border border-gray-200"
+                      onError={(e) => {
+                        (e.target as HTMLImageElement).style.display = 'none';
+                      }}
+                    />
+                  </div>
+                )}
+              </div>
             </div>
             <div className="p-6 border-t border-gray-200 flex justify-end gap-3">
               <button
@@ -502,6 +544,33 @@ export default function AdminDashboard() {
                   onChange={(e) => setNewArticle({ ...newArticle, tags: e.target.value })}
                   className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"
                 />
+              </div>
+              <div>
+                <label className="block text-sm font-medium text-gray-700 mb-2">
+                  Featured Image URL
+                </label>
+                <input
+                  type="url"
+                  value={newArticle.featuredImage}
+                  onChange={(e) => setNewArticle({ ...newArticle, featuredImage: e.target.value })}
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                  placeholder="https://images.unsplash.com/photo-..."
+                />
+                <p className="text-xs text-gray-500 mt-1">
+                  Paste an image URL from Unsplash, Pexels, or any image hosting service.
+                </p>
+                {newArticle.featuredImage && (
+                  <div className="mt-2">
+                    <img 
+                      src={newArticle.featuredImage} 
+                      alt="Preview" 
+                      className="w-full h-32 object-cover rounded-lg border border-gray-200"
+                      onError={(e) => {
+                        (e.target as HTMLImageElement).style.display = 'none';
+                      }}
+                    />
+                  </div>
+                )}
               </div>
             </div>
             <div className="p-6 border-t border-gray-200 flex justify-end gap-3">

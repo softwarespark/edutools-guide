@@ -26,8 +26,7 @@ export default function PrivacyPolicy() {
             
             <h3 className="text-xl font-bold text-gray-900 mb-3 mt-6">1. Information You Provide</h3>
             <ul className="list-disc pl-6 text-gray-700 mb-4 space-y-2">
-              <li>Email address when you subscribe to our newsletter</li>
-              <li>Name and contact information when you submit content</li>
+              <li>Contact information you provide when reaching out to us</li>
               <li>Donation information when you contribute to our website</li>
               <li>Comments and feedback you provide</li>
             </ul>
@@ -45,7 +44,6 @@ export default function PrivacyPolicy() {
             <p className="text-gray-700 mb-4">We use the information we collect to:</p>
             <ul className="list-disc pl-6 text-gray-700 mb-4 space-y-2">
               <li>Provide, maintain, and improve our website</li>
-              <li>Send you updates, newsletters, and marketing communications (with your consent)</li>
               <li>Respond to your comments and questions</li>
               <li>Process donations and transactions</li>
               <li>Analyze usage patterns and trends</li>

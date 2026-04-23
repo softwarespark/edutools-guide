@@ -28,6 +28,16 @@ export default function AdminLogin() {
       <div className="bg-white rounded-2xl shadow-2xl w-full max-w-md p-8">
         {/* Logo */}
         <div className="text-center mb-8">
+          <div className="relative w-20 h-20 mx-auto mb-4">
+            <img
+              src="https://i.imgur.com/UbGHjQb.jpeg"
+              alt="EduTools Guide Logo"
+              className="w-full h-full object-contain mix-blend-multiply"
+              onError={(e) => {
+                (e.target as HTMLImageElement).style.display = 'none';
+              }}
+            />
+          </div>
           <h1 className="text-3xl font-bold text-gray-900 mb-2">Admin Login</h1>
           <p className="text-gray-600">EduTools Guide Dashboard</p>
         </div>

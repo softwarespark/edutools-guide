@@ -31,7 +31,6 @@ export default function TermsOfService() {
               <li>Tutorials on various topics</li>
               <li>Interactive online tools and calculators</li>
               <li>Resource recommendations</li>
-              <li>Newsletter and updates</li>
             </ul>
 
             <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-8">3. User Responsibilities</h2>
@@ -42,7 +41,7 @@ export default function TermsOfService() {
               <li>Not interfere with the proper working of the website</li>
               <li>Not use automated systems to access the website without permission</li>
               <li>Not reproduce, duplicate, or copy any content without authorization</li>
-              <li>Provide accurate information when submitting content or contacting us</li>
+              <li>Provide accurate information when contacting us</li>
               <li>Maintain the confidentiality of your account credentials (if applicable)</li>
             </ul>
 
@@ -70,13 +69,13 @@ export default function TermsOfService() {
 
             <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-8">5. User-Generated Content</h2>
             <p className="text-gray-700 mb-4">
-              If you submit content to our website (comments, articles, tools, etc.), you grant us a non-exclusive, royalty-free, perpetual license to use, reproduce, modify, and display that content on our website.
+              If you provide content or feedback to our website, you grant us a non-exclusive, royalty-free, perpetual license to use, reproduce, modify, and display that content on our website.
             </p>
             <p className="text-gray-700 mb-4">
               You represent and warrant that:
             </p>
             <ul className="list-disc pl-6 text-gray-700 mb-4 space-y-2">
-              <li>You own or have the necessary rights to the content you submit</li>
+              <li>You own or have the necessary rights to the content you provide</li>
               <li>The content does not violate any third-party rights</li>
               <li>The content is accurate and not misleading</li>
               <li>The content does not contain harmful or malicious code</li>

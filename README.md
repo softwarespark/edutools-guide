@@ -138,7 +138,7 @@ To add new categories:
 - Hero section with featured article
 - Recent articles grid
 - Category quick access cards
-- Sidebar with CTA, newsletter, and popular tags
+- Sidebar with donation and popular tags
 
 ### Category Pages (`/category/[category]`)
 - Dynamic category header
@@ -191,7 +191,6 @@ The website is fully responsive with breakpoints at:
 ## 🎯 Future Enhancements
 
 - [ ] Dark mode toggle
-- [ ] Newsletter integration (Mailchimp/ConvertKit)
 - [ ] Comment system (Disqus/Giscus)
 - [ ] More interactive tools
 - [ ] User accounts and bookmarks
@@ -212,8 +211,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 If you find this project helpful, consider supporting:
 - Submit tools or guest posts
-- Share with others
-- Donate via the donation page
+- Sonate via the donation page
 
 ---
 

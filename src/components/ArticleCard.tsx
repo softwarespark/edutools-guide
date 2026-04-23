@@ -22,7 +22,7 @@ export default function ArticleCard({ article }: ArticleCardProps) {
           </div>
         </div>
         <div className="p-6">
-          <div className="flex items-center text-sm text-gray-500 mb-3">
+          <div className="flex items-center text-sm text-gray-600 mb-3">
             <svg className="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
             </svg>
@@ -35,11 +35,11 @@ export default function ArticleCard({ article }: ArticleCardProps) {
           <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-purple-600 transition-colors">
             {article.title}
           </h3>
-          <p className="text-gray-600 mb-4 line-clamp-2">
+          <p className="text-gray-700 mb-4 line-clamp-2">
             {article.excerpt}
           </p>
           {article.author && (
-            <div className="flex items-center text-sm text-gray-500">
+            <div className="flex items-center text-sm text-gray-700">
               <span className="font-medium">By {article.author}</span>
             </div>
           )}

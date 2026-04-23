@@ -18,6 +18,11 @@ export const metadata: Metadata = {
   title: "EduTools Guide - Cookies, Tutorials & Online Tools",
   description: "Your trusted resource for educational tools, tutorials, and guides. Discover cookies, tutorials, and online tools to enhance your learning journey.",
   keywords: "educational tools, tutorials, cookies, online tools, learning resources, study guides",
+  icons: {
+    icon: '/favicon.png',
+    shortcut: '/favicon.png',
+    apple: '/favicon.png',
+  },
 };
 
 export default function RootLayout({
